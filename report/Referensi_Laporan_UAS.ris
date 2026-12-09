@@ -1,0 +1,159 @@
+TY  - JOUR
+AU  - Fleming, Neil D.
+AU  - Mills, Colleen
+TI  - Not Another Inventory, Rather a Catalyst for Reflection
+JO  - To Improve the Academy
+PY  - 1992
+VL  - 11
+SP  - 137
+EP  - 155
+UR  - https://legacy-www.math.harvard.edu/~knill/pedagogy/vark/flemingmills.pdf
+ER  - 
+
+TY  - JOUR
+AU  - Pashler, Harold
+AU  - McDaniel, Mark
+AU  - Rohrer, Doug
+AU  - Bjork, Robert
+TI  - Learning Styles: Concepts and Evidence
+JO  - Psychological Science in the Public Interest
+PY  - 2008
+VL  - 9
+IS  - 3
+SP  - 105
+EP  - 119
+DO  - 10.1111/j.1539-6053.2009.01038.x
+UR  - https://doi.org/10.1111/j.1539-6053.2009.01038.x
+ER  - 
+
+TY  - JOUR
+AU  - Kapoor, Sayash
+AU  - Narayanan, Arvind
+TI  - Leakage and the reproducibility crisis in machine-learning-based science
+JO  - Patterns
+PY  - 2023
+VL  - 4
+IS  - 9
+SP  - 100804
+DO  - 10.1016/j.patter.2023.100804
+UR  - https://doi.org/10.1016/j.patter.2023.100804
+ER  - 
+
+TY  - JOUR
+AU  - Cortes, Corinna
+AU  - Vapnik, Vladimir
+TI  - Support-vector networks
+JO  - Machine Learning
+PY  - 1995
+VL  - 20
+IS  - 3
+SP  - 273
+EP  - 297
+DO  - 10.1007/BF00994018
+UR  - https://doi.org/10.1007/BF00994018
+ER  - 
+
+TY  - JOUR
+AU  - Breiman, Leo
+TI  - Random Forests
+JO  - Machine Learning
+PY  - 2001
+VL  - 45
+IS  - 1
+SP  - 5
+EP  - 32
+DO  - 10.1023/A:1010933404324
+UR  - https://doi.org/10.1023/A:1010933404324
+ER  - 
+
+TY  - JOUR
+AU  - Pedregosa, Fabian
+AU  - Varoquaux, Gaël
+AU  - Gramfort, Alexandre
+AU  - Michel, Vincent
+AU  - Thirion, Bertrand
+AU  - Grisel, Olivier
+AU  - Blondel, Mathieu
+AU  - Prettenhofer, Peter
+AU  - Weiss, Ron
+AU  - Dubourg, Vincent
+AU  - Vanderplas, Jake
+AU  - Passos, Alexandre
+AU  - Cournapeau, David
+AU  - Brucher, Matthieu
+AU  - Perrot, Matthieu
+AU  - Duchesnay, Édouard
+TI  - Scikit-learn: Machine Learning in Python
+JO  - Journal of Machine Learning Research
+PY  - 2011
+VL  - 12
+SP  - 2825
+EP  - 2830
+UR  - https://jmlr.org/papers/v12/pedregosa11a.html
+ER  - 
+
+TY  - JOUR
+AU  - Varma, Sudhir
+AU  - Simon, Richard
+TI  - Bias in error estimation when using cross-validation for model selection
+JO  - BMC Bioinformatics
+PY  - 2006
+VL  - 7
+SP  - 91
+DO  - 10.1186/1471-2105-7-91
+UR  - https://doi.org/10.1186/1471-2105-7-91
+ER  - 
+
+TY  - JOUR
+AU  - Sokolova, Marina
+AU  - Lapalme, Guy
+TI  - A systematic analysis of performance measures for classification tasks
+JO  - Information Processing & Management
+PY  - 2009
+VL  - 45
+IS  - 4
+SP  - 427
+EP  - 437
+DO  - 10.1016/j.ipm.2009.03.002
+UR  - https://doi.org/10.1016/j.ipm.2009.03.002
+ER  - 
+
+TY  - JOUR
+AU  - Willmott, Cort J.
+AU  - Matsuura, Kenji
+TI  - Advantages of the mean absolute error (MAE) over the root mean square error (RMSE) in assessing average model performance
+JO  - Climate Research
+PY  - 2005
+VL  - 30
+IS  - 1
+SP  - 79
+EP  - 82
+DO  - 10.3354/cr030079
+UR  - https://doi.org/10.3354/cr030079
+ER  - 
+
+TY  - JOUR
+AU  - Ojala, Markus
+AU  - Garriga, Gemma C.
+TI  - Permutation Tests for Studying Classifier Performance
+JO  - Journal of Machine Learning Research
+PY  - 2010
+VL  - 11
+SP  - 1833
+EP  - 1863
+UR  - https://jmlr.org/papers/v11/ojala10a.html
+ER  - 
+
+TY  - JOUR
+AU  - Benjamini, Yoav
+AU  - Hochberg, Yosef
+TI  - Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing
+JO  - Journal of the Royal Statistical Society: Series B (Methodological)
+PY  - 1995
+VL  - 57
+IS  - 1
+SP  - 289
+EP  - 300
+DO  - 10.1111/j.2517-6161.1995.tb02031.x
+UR  - https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+ER  - 
