@@ -1,7 +1,7 @@
 {
   "nama_model": "Random Forest (tuning)",
   "file_model": "models/Model_regresi.joblib",
-  "dibuat": "2026-11-25 13:58",
+  "dibuat": "2026-12-09 14:48",
   "proyek": "UAS Pembelajaran Mesin - Proyek B Regresi IPK (KelpAdam)",
   "framework": "VARK",
   "input": "64 indikator 0/1 hasil encode_vark (1 = opsi dipilih); urutan kolom wajib sama dengan 'fitur'",
@@ -107,7 +107,7 @@
     "R2 test": -0.0006369256049116867
   },
   "versi": {
-    "python": "3.12.10",
+    "python": "3.14.3",
     "scikit-learn": "1.9.1",
     "pandas": "3.1.1",
     "numpy": "2.5.5",

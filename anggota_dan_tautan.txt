@@ -13,4 +13,4 @@ PEMBAGIAN TUGAS
 
 TAUTAN
 Repository kode     : https://github.com/edwardchristi4n/machine_learning_final_exam
-Aplikasi Streamlit  : 
+Aplikasi Streamlit  : https://kelpadam-uas-machinelearning.streamlit.app/

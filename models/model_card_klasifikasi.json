@@ -1,7 +1,7 @@
 {
   "nama_model": "SVM (tuning)",
   "file_model": "models/Model_klasifikasi.joblib",
-  "dibuat": "2026-11-28 10:39",
+  "dibuat": "2026-12-09 14:41",
   "proyek": "UAS Pembelajaran Mesin - Proyek A Klasifikasi Preferensi Belajar (KelpAdam)",
   "framework": "VARK",
   "input": "64 indikator 0/1 hasil encode_vark (1 = opsi dipilih); urutan kolom wajib sama dengan 'fitur'",
@@ -118,7 +118,7 @@
     "Seri": 0.16666666666666666
   },
   "versi": {
-    "python": "3.12.10",
+    "python": "3.14.3",
     "scikit-learn": "1.9.1",
     "pandas": "3.1.1",
     "numpy": "2.5.5",
