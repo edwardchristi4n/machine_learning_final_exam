@@ -9,8 +9,8 @@ Keduanya dirangkum dalam satu aplikasi Streamlit dengan dua tab.
 
 | | Tautan |
 |---|---|
-| Aplikasi Streamlit | `https://<isi-setelah-deploy>.streamlit.app` |
-| Repository kode | `https://github.com/<username>/<nama-repo>` |
+| Aplikasi Streamlit | https://kelpadam-uas-machinelearning.streamlit.app/ |
+| Repository kode | https://github.com/edwardchristi4n/machine_learning_final_exam |
 
 ---
 
@@ -19,19 +19,19 @@ Keduanya dirangkum dalam satu aplikasi Streamlit dengan dua tab.
 | Proyek | Model terpilih | Hasil di data test | Pembanding (baseline) |
 |---|---|---|---|
 | A – Klasifikasi | SVM (rbf, C=1, gamma=scale, class_weight=balanced) | accuracy 0,641 · macro-F1 0,614 (39 responden) | accuracy 0,256 · macro-F1 0,082 |
-| B – Regresi IPK | Random Forest (500 pohon, min_samples_leaf=3, max_features=sqrt, max_depth=5) | MAE 0,345 · RMSE 0,427 · R² 0,07 (35 responden) | MAE 0,356 · R² 0,00 |
+| B – Regresi IPK | Random Forest (500 pohon, min_samples_leaf=3, max_features=sqrt, max_depth=5) | MAE 0,345 · RMSE 0,427 · R² 0,065 (35 responden) | MAE 0,356 · R² −0,001 |
 
 - **Klasifikasi:** model jauh di atas baseline. Kesalahan menumpuk pada kelas **Seri** dan pada responden yang selisih skor dua modalitas terkuatnya 0–1.
 - **Regresi:** semua model praktis setara dengan menebak rata-rata IPK (uji permutasi p = 0,29; bootstrap CI selisih MAE mencakup 0). Jawaban VARK hampir tidak membawa informasi tentang IPK. Ini temuan, bukan kesalahan pipeline.
 
-Detail ada di notebook, di `TUNING_DAN_EKSPERIMEN.md`, dan di `report/Laporan_UAS.pdf`.
+Detail ada di kedua notebook dan di `report/Laporan_UAS.pdf`.
 
 ---
 
 ## Struktur folder
 
 ```
-KelpAdam_UAS_MachineLearning/
+machine_learning_final_exam/
 ├── dataset/
 │   ├── raw/                        # data mentah dari dosen (TIDAK di-commit, lihat .gitignore)
 │   ├── processed_UTS/              # KelpAdam_survey_prepared.csv (192 × 216) = input kedua notebook
@@ -48,11 +48,11 @@ KelpAdam_UAS_MachineLearning/
 │   └── app.py                      # aplikasi Streamlit satu file (tab Klasifikasi & Regresi IPK)
 ├── .streamlit/
 │   └── config.toml                 # tema tampilan aplikasi (warna & huruf), tidak memengaruhi model
-├── report/                         # Laporan_UAS.pdf
+├── report/
+│   └── Laporan_UAS.pdf             # laporan gabungan 6 halaman
 ├── requirements.txt
 ├── README.md
-├── anggota_dan_tautan.txt
-└── TUNING_DAN_EKSPERIMEN.md
+└── anggota_dan_tautan.txt
 ```
 
 ---
@@ -95,7 +95,9 @@ Aplikasi terbuka di `http://localhost:8501`. Isi 16 pertanyaan VARK (boleh mence
 2. Buka [share.streamlit.io](https://share.streamlit.io), lalu pilih **Create app → Deploy a public app from GitHub**.
 3. Isi **Repository** dan **Branch** (`main`), lalu **Main file path** = `streamlit/app.py`.
 4. Di **Advanced settings**, pilih **Python 3.12**.
-5. Klik **Deploy**. `requirements.txt` di folder utama otomatis dipasang. Setelah selesai, salin URL aplikasi ke tabel tautan di atas dan ke `anggota_dan_tautan.txt`.
+5. Klik **Deploy**. `requirements.txt` di folder utama otomatis dipasang.
+
+Aplikasi kelompok ini sudah dideploy di https://kelpadam-uas-machinelearning.streamlit.app/.
 
 ---
 
@@ -111,9 +113,9 @@ Aplikasi terbuka di `http://localhost:8501`. Isi 16 pertanyaan VARK (boleh mence
 ## Privasi data
 
 - `dataset/raw/` (file Excel dari dosen) tidak di-commit.
-- Dataset di `processed_UTS/` dan `processed_UAS/` sudah tanpa identitas langsung, tetapi tetap berisi data survei mahasiswa. Repository ini dibuat **Private**. Dosen bisa ditambahkan sebagai collaborator.
+- Dataset di `processed_UTS/` dan `processed_UAS/` berasal dari file survei dosen yang sudah tanpa identitas (NO_PII). Isinya hanya jawaban survei dan nilai numerik IPS/IPK, tanpa nama, NPM, email, atau data kontak. `processed_UTS/` disertakan supaya kedua notebook dapat dijalankan ulang langsung dari repository.
 - Aplikasi Streamlit tidak membutuhkan dataset sama sekali, hanya `models/` dan `streamlit/`.
 
 ## Anggota
 
-Nama anggota, pembagian tugas, dan tautan ada di `anggota_dan_tautan.txt`.
+Nama anggota, pembagian tugas, dan tautan ada di `anggota_dan_tautan.txt`.  

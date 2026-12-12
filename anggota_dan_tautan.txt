@@ -8,7 +8,7 @@ ANGGOTA
 
 PEMBAGIAN TUGAS
 - Edward  : Pengerjaan code, notebook Regresi dan Klasifikasi serta pemilihan model dan melaksanakan eksperimen tuning pada model. 
-- Viriya  : Pembuatan laporan hasil eksperimen dan mencari referensi untuk pemodelano dan laporan.
+- Viriya  : Pembuatan laporan hasil eksperimen dan mencari referensi untuk pemodelan dan laporan.
 - Andreas : Pencarian referensi laporan, pembuatan streamlit, dan deploy streamlit
 
 TAUTAN
